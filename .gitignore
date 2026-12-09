@@ -12,3 +12,5 @@
 !docs/**/*.csv
 data_deposit_cosmx_paper/
 UM*/
+!scripts/chunks_*.csv
+!scripts/units_*.txt
