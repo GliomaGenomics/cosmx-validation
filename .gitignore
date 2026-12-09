@@ -1,0 +1,14 @@
+# data and outputs stay on AIRE ($SCRATCH/cosmx_public); only code and documents are tracked
+*.rds
+*.RData
+*.zip
+*.mtx
+*.tsv
+*.csv
+*.txt
+*.out
+*.log
+*.html
+!docs/**/*.csv
+data_deposit_cosmx_paper/
+UM*/
